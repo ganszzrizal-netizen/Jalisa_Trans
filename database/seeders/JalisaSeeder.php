@@ -59,9 +59,9 @@ class JalisaSeeder extends Seeder
 
         Armada::query()->delete();
         $armadaData = [
-            ['nama' => 'Toyota Hiace', 'kapasitas' => '14 Penumpang', 'gambar' => 'images/hiace.jpg', 'deskripsi' => 'Kendaraan berkapasitas besar, ideal untuk travel antar kota dan rombongan.'],
-            ['nama' => 'Toyota Innova', 'kapasitas' => '7 Penumpang', 'gambar' => 'images/innova.jpg', 'deskripsi' => 'MPV nyaman dan bertenaga untuk perjalanan keluarga maupun bisnis.'],
-            ['nama' => 'Toyota Avanza', 'kapasitas' => '7 Penumpang', 'gambar' => 'images/avanza.jpg', 'deskripsi' => 'Mobil keluarga yang lincah, hemat bahan bakar, dan nyaman dikendarai.'],
+            ['nama' => 'Toyota Hiace', 'kapasitas' => '14 Penumpang', 'gambar' => 'images/hiacee.jpg', 'deskripsi' => 'Kendaraan berkapasitas besar, ideal untuk travel antar kota dan rombongan.'],
+            ['nama' => 'Toyota Innova', 'kapasitas' => '7 Penumpang', 'gambar' => 'images/innovaa.jpg', 'deskripsi' => 'MPV nyaman dan bertenaga untuk perjalanan keluarga maupun bisnis.'],
+            ['nama' => 'Toyota Avanza', 'kapasitas' => '7 Penumpang', 'gambar' => 'images/vanzaa.jpg', 'deskripsi' => 'Mobil keluarga yang lincah, hemat bahan bakar, dan nyaman dikendarai.'],
             ['nama' => 'Toyata Rush', 'kapasitas' => '7 Penumpang', 'gambar' => 'images/Rush.jpg', 'deskripsi' => 'MPV modern dengan kabin lapang dan kenyamanan ekstra untuk perjalanan jauh.'],
         ];
         $armada = [];
